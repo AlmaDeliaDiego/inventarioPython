@@ -1,0 +1,14 @@
+[
+    {
+        "id_producto": 2,
+        "producto": "Fanta",
+        "precio": 35.0,
+        "unidades": 7
+    },
+    {
+        "id_producto": 4,
+        "producto": "Emperador",
+        "precio": 22.0,
+        "unidades": 4
+    }
+]
